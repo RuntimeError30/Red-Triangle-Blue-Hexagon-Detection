@@ -1,0 +1,9 @@
+# Ultralytics dataset config for blue-hexagon / red-triangle detection
+# Paths are relative to this file's location.
+path: ./dataset
+train: images/train
+val: images/val
+
+names:
+  0: blue_hexagon
+  1: red_triangle
